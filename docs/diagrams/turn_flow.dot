@@ -1,0 +1,27 @@
+digraph T {
+  rankdir=TB; fontname="Helvetica"; node [fontname="Helvetica", fontsize=10, shape=box, style="rounded,filled", fillcolor="#F4F6F8", color="#5B6770"]; edge [fontname="Helvetica", fontsize=9, color="#5B6770"];
+  label="Figure 2. Component-level decision flow for one conversational turn"; labelloc=t; fontsize=14;
+  in [label="User message", shape=oval, fillcolor="#E3F0FB"];
+  rs [label="① READ state (SQLite)\nlast_query, aspect, subject,\ndoc_scope, citations", fillcolor="#FFF4DD"];
+  vi [label="check_input\nempty / too long / no letters?\nredact EMAIL, PHONE, AADHAAR, PAN, CARD"];
+  inj [label="injection pattern?", shape=diamond];
+  it [label="Rule-based intent\nreset | greeting | help | list_docs |\nlegal_advice | question", shape=diamond];
+  canned [label="Controlled template reply\n(reset clears topic state)"];
+  fu [label="Follow-up resolver\nexplicit cue / pronoun / no subject\n→ add prior aspect + subject,\ninherit or switch doc scope"];
+  cl [label="Aspect but no subject\nand no context?", shape=diamond];
+  clar [label="Ask clarification"];
+  rt [label="Hybrid retrieval (L6)\nscope filter + aspect re-rank"];
+  rty [label="top < τ and scoped?\n→ retry unscoped"];
+  gr [label="Grounding check\nscore ≥ 0.25, coverage ≥ 0.4,\nsupport ≥ 0.25", shape=diamond];
+  ref [label="no_evidence / out_of_scope\n(name closest sections, no guess)"];
+  ge [label="Generate (L7–L8)\nquote best sentences + [DOC §x.y]"];
+  vo [label="check_output\ncited ⊆ retrieved, quotes verbatim,\ndisclaimer, length\n(LLM fails → extractive fallback)"];
+  ws [label="② WRITE state + turn log\n(SQLite, trace.jsonl)", fillcolor="#FFF4DD"];
+  out [label="Validated answer", shape=oval, fillcolor="#E3F0FB"];
+  in -> rs -> vi; vi -> ws [label="invalid → message", style=dashed];
+  vi -> inj; inj -> ws [label="yes → refuse", style=dashed]; inj -> it [label="no"];
+  it -> canned [label="non-question"]; canned -> ws;
+  it -> fu [label="question / legal_advice"];
+  fu -> cl; cl -> clar [label="yes"]; clar -> ws; cl -> rt [label="no"];
+  rt -> rty -> gr; gr -> ref [label="fail"]; ref -> ws; gr -> ge [label="pass"]; ge -> vo -> ws -> out;
+}

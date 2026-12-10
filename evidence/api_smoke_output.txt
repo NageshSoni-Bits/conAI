@@ -1,0 +1,134 @@
+$ curl localhost:8000/health
+{"status":"ok","clauses":76,"documents":4,"embedder":"lsa","store":"chroma","dims":75,"build_seconds":0.539,"generator":"extractive"}
+
+$ curl -X POST localhost:8000/chat -d {"session_id":"api-demo","message":"How long are invoices kept?"}
+{
+    "session_id": "api-demo",
+    "turn": 1,
+    "user_text": "How long are invoices kept?",
+    "intent": "question",
+    "answer": "Customer Privacy Notice \u2014 Order and invoice records [CPN \u00a76.3]:\n  \u2022 \u201cOrder records and invoices are kept for 8 years from the end of the financial year in which the order was placed, to meet tax and accounting obligations.\u201d\nCustomer Privacy Notice \u2014 Customer service records [CPN \u00a76.4]:\n  \u2022 \u201cChat transcripts and emails are kept for 2 years after the case is closed.\u201d\n  \u2022 \u201cCall recordings are kept for 90 days.\u201d\nNote: general information from Lumora's sample privacy notices, not legal advice.",
+    "resolved_query": "How long are invoices kept?",
+    "followup": false,
+    "scope": "all notices",
+    "citations": [
+        "CPN-6.3",
+        "CPN-6.4"
+    ],
+    "hits": [
+        {
+            "clause_id": "CPN-6.3",
+            "citation": "[CPN \u00a76.3]",
+            "score": 0.616,
+            "dense": 0.616,
+            "lexical": 0.575
+        },
+        {
+            "clause_id": "CPN-6.4",
+            "citation": "[CPN \u00a76.4]",
+            "score": 0.569,
+            "dense": 0.56,
+            "lexical": 0.535
+        },
+        {
+            "clause_id": "CPN-6.5",
+            "citation": "[CPN \u00a76.5]",
+            "score": 0.518,
+            "dense": 0.445,
+            "lexical": 0.514
+        },
+        {
+            "clause_id": "EPN-4.3",
+            "citation": "[EPN \u00a74.3]",
+            "score": 0.46,
+            "dense": 0.362,
+            "lexical": 0.471
+        }
+    ],
+    "generator": "extractive",
+    "validation": [],
+    "actions": [
+        "validate_input",
+        "intent:question",
+        "standalone_query",
+        "retrieve(scope=all)",
+        "grounding_check(top=0.62,coverage=1.00,support=1.00)",
+        "generate:extractive",
+        "validate_output"
+    ],
+    "latency_ms": 29.3
+}
+$ curl -X POST localhost:8000/chat -d {"session_id":"api-demo","message":"and for payroll?"}
+{
+    "session_id": "api-demo",
+    "turn": 2,
+    "user_text": "and for payroll?",
+    "intent": "question",
+    "answer": "Employee and Applicant Privacy Notice \u2014 Payroll and tax records [EPN \u00a74.3]:\n  \u2022 \u201cPayroll and tax records are kept for 8 years from the end of the relevant financial year.\u201d\nNote: general information from Lumora's sample privacy notices, not legal advice.",
+    "resolved_query": "and for payroll? kept for retention",
+    "followup": true,
+    "scope": "employees and applicants",
+    "citations": [
+        "EPN-4.3"
+    ],
+    "hits": [
+        {
+            "clause_id": "EPN-4.3",
+            "citation": "[EPN \u00a74.3]",
+            "score": 0.636,
+            "dense": 0.602,
+            "lexical": 0.608
+        },
+        {
+            "clause_id": "EPN-4.2",
+            "citation": "[EPN \u00a74.2]",
+            "score": 0.469,
+            "dense": 0.378,
+            "lexical": 0.475
+        },
+        {
+            "clause_id": "EPN-4.4",
+            "citation": "[EPN \u00a74.4]",
+            "score": 0.464,
+            "dense": 0.373,
+            "lexical": 0.471
+        },
+        {
+            "clause_id": "DRS-2.5",
+            "citation": "[DRS \u00a72.5]",
+            "score": 0.435,
+            "dense": 0.312,
+            "lexical": 0.458
+        }
+    ],
+    "generator": "extractive",
+    "validation": [],
+    "actions": [
+        "validate_input",
+        "intent:question",
+        "resolve_followup",
+        "retrieve(scope=EPN,DRS)",
+        "grounding_check(top=0.64,coverage=1.00,support=1.00)",
+        "generate:extractive",
+        "validate_output"
+    ],
+    "latency_ms": 7.8
+}
+$ curl localhost:8000/sessions/api-demo
+{
+    "session_id": "api-demo",
+    "turn_count": 2,
+    "last_query": "and for payroll? kept for retention",
+    "last_aspect": "retention",
+    "last_subject": [
+        "invoices"
+    ],
+    "doc_scope": [
+        "EPN",
+        "DRS"
+    ],
+    "scope_label": "employees and applicants",
+    "last_citations": [
+        "EPN-4.3"
+    ]
+}

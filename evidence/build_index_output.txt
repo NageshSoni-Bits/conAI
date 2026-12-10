@@ -1,0 +1,9 @@
+$ python -m privacy_nav.cli --build-index
+{
+ "clauses": 76,
+ "documents": 4,
+ "embedder": "lsa",
+ "store": "chroma",
+ "dims": 75,
+ "build_seconds": 0.542
+}

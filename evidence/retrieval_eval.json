@@ -1,0 +1,863 @@
+{
+ "manifest": {
+  "clauses": 76,
+  "documents": 4,
+  "embedder": "lsa",
+  "store": "chroma",
+  "dims": 75,
+  "build_seconds": 0.542
+ },
+ "results": {
+  "dense_only (alpha=1.0)": {
+   "alpha": 1.0,
+   "threshold": 0.25,
+   "n_in_domain": 30,
+   "n_out_domain": 6,
+   "hit@1": 0.6,
+   "hit@3": 0.9,
+   "mrr": 0.747,
+   "ood_rejection": 1.0,
+   "in_domain_false_rejection": 0.067,
+   "misses": [
+    {
+     "q": "How long are call recordings stored?",
+     "gold": [
+      "CPN-6.4",
+      "DRS-2.3"
+     ],
+     "top3": [
+      "CPN-2.5",
+      "DRS-2.6",
+      "EPN-2.4"
+     ],
+     "rank": null
+    },
+    {
+     "q": "How many years do you keep invoices?",
+     "gold": [
+      "CPN-6.3",
+      "DRS-2.2"
+     ],
+     "top3": [
+      "CPN-3.5",
+      "DRS-2.2",
+      "CPN-6.3"
+     ],
+     "rank": 2
+    },
+    {
+     "q": "How do I withdraw consent for marketing emails?",
+     "gold": [
+      "CPN-4.2"
+     ],
+     "top3": [
+      "CPN-4.4",
+      "DRS-2.4",
+      "CPN-4.2"
+     ],
+     "rank": 3
+    },
+    {
+     "q": "Is marketing consent required to buy something?",
+     "gold": [
+      "CPN-3.2"
+     ],
+     "top3": [
+      "DRS-2.4",
+      "CPN-3.2",
+      "CPN-6.6"
+     ],
+     "rank": 2
+    },
+    {
+     "q": "What happens to my data after I withdraw consent?",
+     "gold": [
+      "CPN-4.3"
+     ],
+     "top3": [
+      "CPN-4.4",
+      "DRS-2.4",
+      "CPN-4.2"
+     ],
+     "rank": 4
+    },
+    {
+     "q": "How long do advertising cookies last?",
+     "gold": [
+      "CKP-4.2"
+     ],
+     "top3": [
+      "CKP-2.4",
+      "CKP-4.2",
+      "CKP-5.2"
+     ],
+     "rank": 2
+    },
+    {
+     "q": "Who do you share my delivery address with?",
+     "gold": [
+      "CPN-5.1"
+     ],
+     "top3": [
+      "EPN-5.1",
+      "CPN-5.2",
+      "CPN-5.1"
+     ],
+     "rank": 3
+    },
+    {
+     "q": "How do I ask for a copy of my data?",
+     "gold": [
+      "CPN-7.1",
+      "CPN-7.5"
+     ],
+     "top3": [
+      "CKP-3.3",
+      "CPN-7.1",
+      "CPN-7.2"
+     ],
+     "rank": 2
+    },
+    {
+     "q": "Do you store my full card number?",
+     "gold": [
+      "CPN-2.2"
+     ],
+     "top3": [
+      "CPN-2.5",
+      "CPN-2.2",
+      "CPN-2.1"
+     ],
+     "rank": 2
+    },
+    {
+     "q": "How long do you keep CVs of rejected candidates?",
+     "gold": [
+      "EPN-4.1",
+      "DRS-3.1"
+     ],
+     "top3": [
+      "EPN-2.3",
+      "EPN-4.1",
+      "DRS-3.1"
+     ],
+     "rank": 2
+    },
+    {
+     "q": "Do you monitor employees' personal phones?",
+     "gold": [
+      "EPN-2.4"
+     ],
+     "top3": [
+      "EPN-6.1",
+      "CPN-5.2",
+      "EPN-6.2"
+     ],
+     "rank": null
+    },
+    {
+     "q": "What is a legal hold?",
+     "gold": [
+      "DRS-1.2"
+     ],
+     "top3": [
+      "DRS-2.6",
+      "DRS-1.2",
+      "DRS-1.1"
+     ],
+     "rank": 2
+    }
+   ]
+  },
+  "lexical_only (alpha=0.0)": {
+   "alpha": 0.0,
+   "threshold": 0.25,
+   "n_in_domain": 30,
+   "n_out_domain": 6,
+   "hit@1": 0.833,
+   "hit@3": 0.967,
+   "mrr": 0.9,
+   "ood_rejection": 1.0,
+   "in_domain_false_rejection": 0.067,
+   "misses": [
+    {
+     "q": "How long are call recordings stored?",
+     "gold": [
+      "CPN-6.4",
+      "DRS-2.3"
+     ],
+     "top3": [
+      "CPN-2.4",
+      "DRS-2.3",
+      "CPN-6.4"
+     ],
+     "rank": 2
+    },
+    {
+     "q": "How many years do you keep invoices?",
+     "gold": [
+      "CPN-6.3",
+      "DRS-2.2"
+     ],
+     "top3": [
+      "CPN-3.5",
+      "DRS-2.2",
+      "CPN-6.3"
+     ],
+     "rank": 2
+    },
+    {
+     "q": "How do I ask for a copy of my data?",
+     "gold": [
+      "CPN-7.1",
+      "CPN-7.5"
+     ],
+     "top3": [
+      "CKP-3.3",
+      "CPN-7.1",
+      "CPN-7.2"
+     ],
+     "rank": 2
+    },
+    {
+     "q": "Do you monitor employees' personal phones?",
+     "gold": [
+      "EPN-2.4"
+     ],
+     "top3": [
+      "EPN-6.2",
+      "EPN-2.2",
+      "EPN-6.1"
+     ],
+     "rank": null
+    },
+    {
+     "q": "What is a legal hold?",
+     "gold": [
+      "DRS-1.2"
+     ],
+     "top3": [
+      "DRS-2.6",
+      "DRS-1.2",
+      "DRS-1.1"
+     ],
+     "rank": 2
+    }
+   ]
+  },
+  "hybrid (alpha=0.3)": {
+   "alpha": 0.3,
+   "threshold": 0.25,
+   "n_in_domain": 30,
+   "n_out_domain": 6,
+   "hit@1": 0.7,
+   "hit@3": 0.967,
+   "mrr": 0.828,
+   "ood_rejection": 1.0,
+   "in_domain_false_rejection": 0.067,
+   "misses": [
+    {
+     "q": "How long are call recordings stored?",
+     "gold": [
+      "CPN-6.4",
+      "DRS-2.3"
+     ],
+     "top3": [
+      "CPN-2.5",
+      "CPN-2.4",
+      "DRS-2.3"
+     ],
+     "rank": 3
+    },
+    {
+     "q": "How many years do you keep invoices?",
+     "gold": [
+      "CPN-6.3",
+      "DRS-2.2"
+     ],
+     "top3": [
+      "CPN-3.5",
+      "DRS-2.2",
+      "CPN-6.3"
+     ],
+     "rank": 2
+    },
+    {
+     "q": "Is marketing consent required to buy something?",
+     "gold": [
+      "CPN-3.2"
+     ],
+     "top3": [
+      "DRS-2.4",
+      "CPN-3.2",
+      "CPN-4.2"
+     ],
+     "rank": 2
+    },
+    {
+     "q": "What happens to my data after I withdraw consent?",
+     "gold": [
+      "CPN-4.3"
+     ],
+     "top3": [
+      "CPN-4.4",
+      "CPN-4.3",
+      "DRS-2.4"
+     ],
+     "rank": 2
+    },
+    {
+     "q": "How long do advertising cookies last?",
+     "gold": [
+      "CKP-4.2"
+     ],
+     "top3": [
+      "CKP-2.4",
+      "CKP-4.2",
+      "CKP-5.2"
+     ],
+     "rank": 2
+    },
+    {
+     "q": "Who do you share my delivery address with?",
+     "gold": [
+      "CPN-5.1"
+     ],
+     "top3": [
+      "EPN-5.1",
+      "CPN-5.1",
+      "CPN-5.2"
+     ],
+     "rank": 2
+    },
+    {
+     "q": "How do I ask for a copy of my data?",
+     "gold": [
+      "CPN-7.1",
+      "CPN-7.5"
+     ],
+     "top3": [
+      "CKP-3.3",
+      "CPN-7.1",
+      "CPN-7.2"
+     ],
+     "rank": 2
+    },
+    {
+     "q": "Do you monitor employees' personal phones?",
+     "gold": [
+      "EPN-2.4"
+     ],
+     "top3": [
+      "EPN-6.1",
+      "EPN-6.2",
+      "EPN-2.2"
+     ],
+     "rank": null
+    },
+    {
+     "q": "What is a legal hold?",
+     "gold": [
+      "DRS-1.2"
+     ],
+     "top3": [
+      "DRS-2.6",
+      "DRS-1.2",
+      "DRS-1.1"
+     ],
+     "rank": 2
+    }
+   ]
+  },
+  "hybrid without aspect re-rank": {
+   "alpha": 0.3,
+   "threshold": 0.25,
+   "n_in_domain": 30,
+   "n_out_domain": 6,
+   "hit@1": 0.667,
+   "hit@3": 0.967,
+   "mrr": 0.8,
+   "ood_rejection": 1.0,
+   "in_domain_false_rejection": 0.067,
+   "misses": [
+    {
+     "q": "How long are call recordings stored?",
+     "gold": [
+      "CPN-6.4",
+      "DRS-2.3"
+     ],
+     "top3": [
+      "CPN-2.5",
+      "CPN-2.4",
+      "DRS-2.3"
+     ],
+     "rank": 3
+    },
+    {
+     "q": "How many years do you keep invoices?",
+     "gold": [
+      "CPN-6.3",
+      "DRS-2.2"
+     ],
+     "top3": [
+      "CPN-3.5",
+      "DRS-2.2",
+      "CPN-6.3"
+     ],
+     "rank": 2
+    },
+    {
+     "q": "How do I withdraw consent for marketing emails?",
+     "gold": [
+      "CPN-4.2"
+     ],
+     "top3": [
+      "DRS-2.4",
+      "CPN-4.2",
+      "CPN-6.6"
+     ],
+     "rank": 2
+    },
+    {
+     "q": "Is marketing consent required to buy something?",
+     "gold": [
+      "CPN-3.2"
+     ],
+     "top3": [
+      "DRS-2.4",
+      "CPN-6.6",
+      "CPN-3.2"
+     ],
+     "rank": 3
+    },
+    {
+     "q": "What happens to my data after I withdraw consent?",
+     "gold": [
+      "CPN-4.3"
+     ],
+     "top3": [
+      "DRS-2.4",
+      "CPN-4.4",
+      "CPN-4.3"
+     ],
+     "rank": 3
+    },
+    {
+     "q": "How long do advertising cookies last?",
+     "gold": [
+      "CKP-4.2"
+     ],
+     "top3": [
+      "CKP-2.4",
+      "CKP-4.2",
+      "CKP-5.2"
+     ],
+     "rank": 2
+    },
+    {
+     "q": "Who do you share my delivery address with?",
+     "gold": [
+      "CPN-5.1"
+     ],
+     "top3": [
+      "EPN-5.1",
+      "CPN-5.1",
+      "CPN-5.2"
+     ],
+     "rank": 2
+    },
+    {
+     "q": "How do I ask for a copy of my data?",
+     "gold": [
+      "CPN-7.1",
+      "CPN-7.5"
+     ],
+     "top3": [
+      "CKP-3.3",
+      "CPN-7.1",
+      "CPN-7.2"
+     ],
+     "rank": 2
+    },
+    {
+     "q": "Do you monitor employees' personal phones?",
+     "gold": [
+      "EPN-2.4"
+     ],
+     "top3": [
+      "EPN-6.1",
+      "EPN-6.2",
+      "EPN-2.2"
+     ],
+     "rank": null
+    },
+    {
+     "q": "What is a legal hold?",
+     "gold": [
+      "DRS-1.2"
+     ],
+     "top3": [
+      "DRS-2.6",
+      "DRS-1.2",
+      "DRS-1.1"
+     ],
+     "rank": 2
+    }
+   ]
+  },
+  "sweep": [
+   {
+    "alpha": 0.0,
+    "threshold": 0.2,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.833,
+    "hit@3": 0.967,
+    "mrr": 0.9,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.067
+   },
+   {
+    "alpha": 0.0,
+    "threshold": 0.25,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.833,
+    "hit@3": 0.967,
+    "mrr": 0.9,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.067
+   },
+   {
+    "alpha": 0.0,
+    "threshold": 0.28,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.833,
+    "hit@3": 0.967,
+    "mrr": 0.9,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.1
+   },
+   {
+    "alpha": 0.0,
+    "threshold": 0.32,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.833,
+    "hit@3": 0.967,
+    "mrr": 0.9,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.1
+   },
+   {
+    "alpha": 0.2,
+    "threshold": 0.2,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.733,
+    "hit@3": 0.967,
+    "mrr": 0.844,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.067
+   },
+   {
+    "alpha": 0.2,
+    "threshold": 0.25,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.733,
+    "hit@3": 0.967,
+    "mrr": 0.844,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.067
+   },
+   {
+    "alpha": 0.2,
+    "threshold": 0.28,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.733,
+    "hit@3": 0.967,
+    "mrr": 0.844,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.067
+   },
+   {
+    "alpha": 0.2,
+    "threshold": 0.32,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.733,
+    "hit@3": 0.967,
+    "mrr": 0.844,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.1
+   },
+   {
+    "alpha": 0.3,
+    "threshold": 0.2,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.7,
+    "hit@3": 0.967,
+    "mrr": 0.828,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.067
+   },
+   {
+    "alpha": 0.3,
+    "threshold": 0.25,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.7,
+    "hit@3": 0.967,
+    "mrr": 0.828,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.067
+   },
+   {
+    "alpha": 0.3,
+    "threshold": 0.28,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.7,
+    "hit@3": 0.967,
+    "mrr": 0.828,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.067
+   },
+   {
+    "alpha": 0.3,
+    "threshold": 0.32,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.7,
+    "hit@3": 0.967,
+    "mrr": 0.828,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.1
+   },
+   {
+    "alpha": 0.4,
+    "threshold": 0.2,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.7,
+    "hit@3": 0.933,
+    "mrr": 0.819,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.067
+   },
+   {
+    "alpha": 0.4,
+    "threshold": 0.25,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.7,
+    "hit@3": 0.933,
+    "mrr": 0.819,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.067
+   },
+   {
+    "alpha": 0.4,
+    "threshold": 0.28,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.7,
+    "hit@3": 0.933,
+    "mrr": 0.819,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.067
+   },
+   {
+    "alpha": 0.4,
+    "threshold": 0.32,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.7,
+    "hit@3": 0.933,
+    "mrr": 0.819,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.1
+   },
+   {
+    "alpha": 0.5,
+    "threshold": 0.2,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.667,
+    "hit@3": 0.933,
+    "mrr": 0.792,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.067
+   },
+   {
+    "alpha": 0.5,
+    "threshold": 0.25,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.667,
+    "hit@3": 0.933,
+    "mrr": 0.792,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.067
+   },
+   {
+    "alpha": 0.5,
+    "threshold": 0.28,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.667,
+    "hit@3": 0.933,
+    "mrr": 0.792,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.067
+   },
+   {
+    "alpha": 0.5,
+    "threshold": 0.32,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.667,
+    "hit@3": 0.933,
+    "mrr": 0.792,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.067
+   },
+   {
+    "alpha": 0.65,
+    "threshold": 0.2,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.633,
+    "hit@3": 0.9,
+    "mrr": 0.764,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.067
+   },
+   {
+    "alpha": 0.65,
+    "threshold": 0.25,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.633,
+    "hit@3": 0.9,
+    "mrr": 0.764,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.067
+   },
+   {
+    "alpha": 0.65,
+    "threshold": 0.28,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.633,
+    "hit@3": 0.9,
+    "mrr": 0.764,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.067
+   },
+   {
+    "alpha": 0.65,
+    "threshold": 0.32,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.633,
+    "hit@3": 0.9,
+    "mrr": 0.764,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.067
+   },
+   {
+    "alpha": 0.8,
+    "threshold": 0.2,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.633,
+    "hit@3": 0.9,
+    "mrr": 0.764,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.067
+   },
+   {
+    "alpha": 0.8,
+    "threshold": 0.25,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.633,
+    "hit@3": 0.9,
+    "mrr": 0.764,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.067
+   },
+   {
+    "alpha": 0.8,
+    "threshold": 0.28,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.633,
+    "hit@3": 0.9,
+    "mrr": 0.764,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.067
+   },
+   {
+    "alpha": 0.8,
+    "threshold": 0.32,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.633,
+    "hit@3": 0.9,
+    "mrr": 0.764,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.067
+   },
+   {
+    "alpha": 1.0,
+    "threshold": 0.2,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.6,
+    "hit@3": 0.9,
+    "mrr": 0.747,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.067
+   },
+   {
+    "alpha": 1.0,
+    "threshold": 0.25,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.6,
+    "hit@3": 0.9,
+    "mrr": 0.747,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.067
+   },
+   {
+    "alpha": 1.0,
+    "threshold": 0.28,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.6,
+    "hit@3": 0.9,
+    "mrr": 0.747,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.067
+   },
+   {
+    "alpha": 1.0,
+    "threshold": 0.32,
+    "n_in_domain": 30,
+    "n_out_domain": 6,
+    "hit@1": 0.6,
+    "hit@3": 0.9,
+    "mrr": 0.747,
+    "ood_rejection": 1.0,
+    "in_domain_false_rejection": 0.067
+   }
+  ]
+ }
+}

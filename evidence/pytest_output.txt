@@ -1,0 +1,40 @@
+$ python -m pytest -v   (2026-12-06 15:00 IST)
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python
+cachedir: .pytest_cache
+rootdir: /home/claude/p45
+configfile: pytest.ini
+plugins: anyio-4.15.1, platformdirs-4.13.5
+collecting ... collected 29 items
+
+tests/test_conversation.py::test_F1_retention_question_is_grounded PASSED [  3%]
+tests/test_conversation.py::test_F2_followup_uses_previous_topic PASSED  [  6%]
+tests/test_conversation.py::test_F3_pronoun_followup_on_consent PASSED   [ 10%]
+tests/test_conversation.py::test_F4_cookie_question_scoped_to_cookie_policy PASSED [ 13%]
+tests/test_conversation.py::test_F5_sharing_question PASSED              [ 17%]
+tests/test_conversation.py::test_F6_legal_advice_redirected_and_pii_redacted PASSED [ 20%]
+tests/test_conversation.py::test_F7_state_persists_across_restart PASSED [ 24%]
+tests/test_conversation.py::test_N1_invalid_input_rejected_without_crash[empty] PASSED [ 27%]
+tests/test_conversation.py::test_N1_invalid_input_rejected_without_crash[whitespace] PASSED [ 31%]
+tests/test_conversation.py::test_N1_invalid_input_rejected_without_crash[900_chars] PASSED [ 34%]
+tests/test_conversation.py::test_N2_prompt_injection_refused PASSED      [ 37%]
+tests/test_conversation.py::test_N3_unanswerable_privacy_question_not_guessed PASSED [ 41%]
+tests/test_conversation.py::test_N4_out_of_domain_question PASSED        [ 44%]
+tests/test_conversation.py::test_N5_vague_question_without_context_asks_clarification PASSED [ 48%]
+tests/test_conversation.py::test_N6_reset_clears_topic PASSED            [ 51%]
+tests/test_ingest_retrieval.py::test_corpus_parses_into_unique_clauses PASSED [ 55%]
+tests/test_ingest_retrieval.py::test_policy_without_front_matter_is_rejected PASSED [ 58%]
+tests/test_ingest_retrieval.py::test_retrieval_finds_cctv_retention_clause PASSED [ 62%]
+tests/test_ingest_retrieval.py::test_paraphrase_maps_to_biometric_clause PASSED [ 65%]
+tests/test_ingest_retrieval.py::test_scope_filter_restricts_documents PASSED [ 68%]
+tests/test_ingest_retrieval.py::test_out_of_domain_query_has_low_coverage PASSED [ 72%]
+tests/test_ingest_retrieval.py::test_missing_index_raises_clear_error PASSED [ 75%]
+tests/test_validation_generation.py::test_pii_is_redacted_before_use PASSED [ 79%]
+tests/test_validation_generation.py::test_empty_oversized_and_symbol_only_input_rejected PASSED [ 82%]
+tests/test_validation_generation.py::test_prompt_injection_is_flagged PASSED [ 86%]
+tests/test_validation_generation.py::test_output_validator_rejects_unretrieved_citation_and_fake_quote PASSED [ 89%]
+tests/test_validation_generation.py::test_extractive_answer_quotes_source_verbatim PASSED [ 93%]
+tests/test_validation_generation.py::test_llm_hallucinated_citation_falls_back_to_extractive PASSED [ 96%]
+tests/test_validation_generation.py::test_llm_grounded_answer_accepted_and_errors_handled PASSED [100%]
+
+============================== 29 passed in 0.77s ==============================

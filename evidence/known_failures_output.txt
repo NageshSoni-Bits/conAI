@@ -1,0 +1,53 @@
+$ python -m privacy_nav.cli --session known-failures --debug --script evidence/known_failures_inputs.txt
+P45 Data Privacy Policy Navigator | session=known-failures | embedder=lsa | store=chroma | generator=extractive
+Ask about retention, consent, cookies, sharing or rights. /state /sources /quit
+
+You> How long are invoices kept?
+
+Navigator> Customer Privacy Notice — Order and invoice records [CPN §6.3]:
+  • “Order records and invoices are kept for 8 years from the end of the financial year in which the order was placed, to meet tax and accounting obligations.”
+Customer Privacy Notice — Customer service records [CPN §6.4]:
+  • “Chat transcripts and emails are kept for 2 years after the case is closed.”
+  • “Call recordings are kept for 90 days.”
+Note: general information from Lumora's sample privacy notices, not legal advice.
+
+  [intent=question followup=False scope=all notices gen=extractive 29.0 ms]
+  [resolved query] How long are invoices kept?
+  [hit] [CPN §6.3]   score=0.616 dense=0.616 lex=0.575
+  [hit] [CPN §6.4]   score=0.569 dense=0.560 lex=0.535
+  [hit] [CPN §6.5]   score=0.518 dense=0.445 lex=0.514
+
+You> Do you monitor employees' personal phones?
+
+Navigator> That's outside what I cover. I only answer questions about Lumora's privacy notices (retention, consent, cookies, sharing, rights, security).
+
+  [intent=out_of_scope followup=False scope=employees and applicants gen=- 8.5 ms]
+  [resolved query] Do you monitor employees' personal phones?
+  [hit] [EPN §6.1]   score=0.215 dense=0.516 lex=0.311
+  [hit] [EPN §6.2]   score=0.201 dense=0.383 lex=0.332
+  [hit] [EPN §2.2]   score=0.184 dense=0.328 lex=0.315
+
+You> How long do you take to answer a grievance?
+
+Navigator> Customer Privacy Notice — Right to grievance redressal [CPN §7.3]:
+  • “If you are unhappy with how we handled your data you can raise a grievance with the DPO.”
+  • “We respond to grievances within 30 days.”
+  • “If you are not satisfied with our response you may complain to the Data Protection Board.”
+Note: general information from Lumora's sample privacy notices, not legal advice.
+
+  [intent=question followup=False scope=all notices gen=extractive 6.3 ms]
+  [resolved query] How long do you take to answer a grievance?
+  [hit] [CPN §7.3]   score=0.516 dense=0.845 lex=0.489
+  [hit] [EPN §6.2]   score=0.350 dense=0.431 lex=0.393
+  [hit] [CPN §9.1]   score=0.227 dense=0.000 lex=0.374
+
+You> Will you tell me if there is a data breach?
+
+Navigator> I couldn't find this in the indexed privacy notices, so I won't guess. The closest sections I found are [CPN §8.2] Personal data breaches, [CPN §9.1] Updates, which don't answer it.
+
+  [intent=no_evidence followup=True scope=all notices gen=- 4.6 ms]
+  [resolved query] Will you tell me if there is a data breach? take answer
+  [hit] [CPN §8.2]   score=0.404 dense=0.981 lex=0.492
+  [hit] [CPN §9.1]   score=0.166 dense=-0.000 lex=0.374
+  [hit] [CKP §3.2]   score=0.158 dense=0.000 lex=0.358
+

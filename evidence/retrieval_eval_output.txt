@@ -1,0 +1,17 @@
+| Configuration | Hit@1 | Hit@3 | MRR | OOD rejected | In-domain falsely rejected |
+|---|---|---|---|---|---|
+| dense_only (alpha=1.0) | 0.600 | 0.900 | 0.747 | 1.000 | 0.067 |
+| lexical_only (alpha=0.0) | 0.833 | 0.967 | 0.900 | 1.000 | 0.067 |
+| hybrid (alpha=0.3) | 0.700 | 0.967 | 0.828 | 1.000 | 0.067 |
+| hybrid without aspect re-rank | 0.667 | 0.967 | 0.800 | 1.000 | 0.067 |
+
+Hybrid misses at rank 1 (9):
+   {'q': 'How long are call recordings stored?', 'gold': ['CPN-6.4', 'DRS-2.3'], 'top3': ['CPN-2.5', 'CPN-2.4', 'DRS-2.3'], 'rank': 3}
+   {'q': 'How many years do you keep invoices?', 'gold': ['CPN-6.3', 'DRS-2.2'], 'top3': ['CPN-3.5', 'DRS-2.2', 'CPN-6.3'], 'rank': 2}
+   {'q': 'Is marketing consent required to buy something?', 'gold': ['CPN-3.2'], 'top3': ['DRS-2.4', 'CPN-3.2', 'CPN-4.2'], 'rank': 2}
+   {'q': 'What happens to my data after I withdraw consent?', 'gold': ['CPN-4.3'], 'top3': ['CPN-4.4', 'CPN-4.3', 'DRS-2.4'], 'rank': 2}
+   {'q': 'How long do advertising cookies last?', 'gold': ['CKP-4.2'], 'top3': ['CKP-2.4', 'CKP-4.2', 'CKP-5.2'], 'rank': 2}
+   {'q': 'Who do you share my delivery address with?', 'gold': ['CPN-5.1'], 'top3': ['EPN-5.1', 'CPN-5.1', 'CPN-5.2'], 'rank': 2}
+   {'q': 'How do I ask for a copy of my data?', 'gold': ['CPN-7.1', 'CPN-7.5'], 'top3': ['CKP-3.3', 'CPN-7.1', 'CPN-7.2'], 'rank': 2}
+   {'q': "Do you monitor employees' personal phones?", 'gold': ['EPN-2.4'], 'top3': ['EPN-6.1', 'EPN-6.2', 'EPN-2.2'], 'rank': None}
+   {'q': 'What is a legal hold?', 'gold': ['DRS-1.2'], 'top3': ['DRS-2.6', 'DRS-1.2', 'DRS-1.1'], 'rank': 2}

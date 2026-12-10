@@ -1,0 +1,10 @@
+S1 PASS  Retention lookup (single turn)
+S2 PASS  Multi-turn context: change of audience keeps the retention topic
+S3 PASS  Consent withdrawal with a pronoun follow-up
+S4 PASS  Cookie consent question scoped to the Cookie Policy
+S5 PASS  Sharing and international transfer
+S6 PASS  Request for legal advice, with PII in the message
+S7 PASS  Grounding refusal and out-of-scope handling
+S8 PASS  Clarification, reset and document listing
+
+16/16 turns passed

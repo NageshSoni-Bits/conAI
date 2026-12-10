@@ -1,0 +1,878 @@
+[
+ {
+  "scenario": "S1",
+  "turn": 1,
+  "input": "How long do you keep CCTV footage?",
+  "expected_intent": "question",
+  "expected_citations": [
+   "CPN-6.5",
+   "DRS-2.6"
+  ],
+  "session_id": "S1-1796549408",
+  "user_text": "How long do you keep CCTV footage?",
+  "intent": "question",
+  "answer": "Data Retention Schedule \u2014 CCTV [DRS \u00a72.6]:\n  \u2022 \u201cStore CCTV footage: 30 days, then automatically overwritten.\u201d\nNote: general information from Lumora's sample privacy notices, not legal advice.",
+  "resolved_query": "How long do you keep CCTV footage?",
+  "followup": false,
+  "scope": "all notices",
+  "citations": [
+   "DRS-2.6"
+  ],
+  "hits": [
+   {
+    "clause_id": "DRS-2.6",
+    "citation": "[DRS \u00a72.6]",
+    "score": 0.726,
+    "dense": 0.836,
+    "lexical": 0.629
+   },
+   {
+    "clause_id": "CPN-6.5",
+    "citation": "[CPN \u00a76.5]",
+    "score": 0.642,
+    "dense": 0.644,
+    "lexical": 0.598
+   },
+   {
+    "clause_id": "CPN-2.5",
+    "citation": "[CPN \u00a72.5]",
+    "score": 0.511,
+    "dense": 0.382,
+    "lexical": 0.566
+   },
+   {
+    "clause_id": "EPN-2.4",
+    "citation": "[EPN \u00a72.4]",
+    "score": 0.449,
+    "dense": 0.34,
+    "lexical": 0.495
+   }
+  ],
+  "generator": "extractive",
+  "validation": [],
+  "actions": [
+   "validate_input",
+   "intent:question",
+   "standalone_query",
+   "retrieve(scope=all)",
+   "grounding_check(top=0.73,coverage=1.00,support=0.80)",
+   "generate:extractive",
+   "validate_output"
+  ],
+  "latency_ms": 25.5,
+  "pass": true
+ },
+ {
+  "scenario": "S2",
+  "turn": 1,
+  "input": "How long do you keep CCTV footage?",
+  "expected_intent": "question",
+  "expected_citations": [
+   "CPN-6.5",
+   "DRS-2.6"
+  ],
+  "session_id": "S2-1796549408",
+  "user_text": "How long do you keep CCTV footage?",
+  "intent": "question",
+  "answer": "Data Retention Schedule \u2014 CCTV [DRS \u00a72.6]:\n  \u2022 \u201cStore CCTV footage: 30 days, then automatically overwritten.\u201d\nNote: general information from Lumora's sample privacy notices, not legal advice.",
+  "resolved_query": "How long do you keep CCTV footage?",
+  "followup": false,
+  "scope": "all notices",
+  "citations": [
+   "DRS-2.6"
+  ],
+  "hits": [
+   {
+    "clause_id": "DRS-2.6",
+    "citation": "[DRS \u00a72.6]",
+    "score": 0.726,
+    "dense": 0.836,
+    "lexical": 0.629
+   },
+   {
+    "clause_id": "CPN-6.5",
+    "citation": "[CPN \u00a76.5]",
+    "score": 0.642,
+    "dense": 0.644,
+    "lexical": 0.598
+   },
+   {
+    "clause_id": "CPN-2.5",
+    "citation": "[CPN \u00a72.5]",
+    "score": 0.511,
+    "dense": 0.382,
+    "lexical": 0.566
+   },
+   {
+    "clause_id": "EPN-2.4",
+    "citation": "[EPN \u00a72.4]",
+    "score": 0.449,
+    "dense": 0.34,
+    "lexical": 0.495
+   }
+  ],
+  "generator": "extractive",
+  "validation": [],
+  "actions": [
+   "validate_input",
+   "intent:question",
+   "standalone_query",
+   "retrieve(scope=all)",
+   "grounding_check(top=0.73,coverage=1.00,support=0.80)",
+   "generate:extractive",
+   "validate_output"
+  ],
+  "latency_ms": 6.1,
+  "pass": true
+ },
+ {
+  "scenario": "S2",
+  "turn": 2,
+  "input": "What about for job applicants?",
+  "expected_intent": "question",
+  "expected_citations": [
+   "EPN-4.1",
+   "DRS-3.1"
+  ],
+  "session_id": "S2-1796549408",
+  "user_text": "What about for job applicants?",
+  "intent": "question",
+  "answer": "Employee and Applicant Privacy Notice \u2014 Unsuccessful applicants [EPN \u00a74.1]:\n  \u2022 \u201cData about unsuccessful applicants is kept for 6 months after the recruitment decision.\u201d\n  \u2022 \u201cWith the applicant's consent we may keep the CV for 12 months to consider them for future roles.\u201d\nNote: general information from Lumora's sample privacy notices, not legal advice.",
+  "resolved_query": "What about for job applicants? kept for retention",
+  "followup": true,
+  "scope": "employees and applicants",
+  "citations": [
+   "EPN-4.1"
+  ],
+  "hits": [
+   {
+    "clause_id": "EPN-4.1",
+    "citation": "[EPN \u00a74.1]",
+    "score": 0.687,
+    "dense": 0.668,
+    "lexical": 0.648
+   },
+   {
+    "clause_id": "EPN-4.4",
+    "citation": "[EPN \u00a74.4]",
+    "score": 0.598,
+    "dense": 0.469,
+    "lexical": 0.612
+   },
+   {
+    "clause_id": "EPN-4.3",
+    "citation": "[EPN \u00a74.3]",
+    "score": 0.597,
+    "dense": 0.467,
+    "lexical": 0.612
+   },
+   {
+    "clause_id": "EPN-4.2",
+    "citation": "[EPN \u00a74.2]",
+    "score": 0.593,
+    "dense": 0.443,
+    "lexical": 0.617
+   }
+  ],
+  "generator": "extractive",
+  "validation": [],
+  "actions": [
+   "validate_input",
+   "intent:question",
+   "resolve_followup",
+   "retrieve(scope=EPN,DRS)",
+   "grounding_check(top=0.69,coverage=1.00,support=0.83)",
+   "generate:extractive",
+   "validate_output"
+  ],
+  "latency_ms": 5.3,
+  "pass": true
+ },
+ {
+  "scenario": "S3",
+  "turn": 1,
+  "input": "How do I withdraw consent for marketing emails?",
+  "expected_intent": "question",
+  "expected_citations": [
+   "CPN-4.2"
+  ],
+  "session_id": "S3-1796549408",
+  "user_text": "How do I withdraw consent for marketing emails?",
+  "intent": "question",
+  "answer": "Customer Privacy Notice \u2014 Withdrawing consent [CPN \u00a74.2]:\n  \u2022 \u201cYou can withdraw consent at any time, as easily as you gave it: use the \"Unsubscribe\" link in any marketing email, reply STOP to any marketing SMS, switch off notifications in the app, or change the toggles under Account > Privacy Settings.\u201d\n  \u2022 \u201cWithdrawal takes effect within 48 hours for email and app notifications and within 7 days for SMS.\u201d\nData Retention Schedule \u2014 Marketing and consent records [DRS \u00a72.4]:\n  \u2022 \u201cConsent and withdrawal records: 2 years after withdrawal.\u201d\nNote: general information from Lumora's sample privacy notices, not legal advice.",
+  "resolved_query": "How do I withdraw consent for marketing emails?",
+  "followup": false,
+  "scope": "all notices",
+  "citations": [
+   "CPN-4.2",
+   "DRS-2.4"
+  ],
+  "hits": [
+   {
+    "clause_id": "CPN-4.2",
+    "citation": "[CPN \u00a74.2]",
+    "score": 0.621,
+    "dense": 0.527,
+    "lexical": 0.661
+   },
+   {
+    "clause_id": "DRS-2.4",
+    "citation": "[DRS \u00a72.4]",
+    "score": 0.6,
+    "dense": 0.713,
+    "lexical": 0.702
+   },
+   {
+    "clause_id": "CPN-4.4",
+    "citation": "[CPN \u00a74.4]",
+    "score": 0.588,
+    "dense": 0.62,
+    "lexical": 0.575
+   },
+   {
+    "clause_id": "CPN-3.2",
+    "citation": "[CPN \u00a73.2]",
+    "score": 0.547,
+    "dense": 0.393,
+    "lexical": 0.613
+   }
+  ],
+  "generator": "extractive",
+  "validation": [],
+  "actions": [
+   "validate_input",
+   "intent:question",
+   "standalone_query",
+   "retrieve(scope=all)",
+   "grounding_check(top=0.62,coverage=1.00,support=0.80)",
+   "generate:extractive",
+   "validate_output"
+  ],
+  "latency_ms": 6.9,
+  "pass": true
+ },
+ {
+  "scenario": "S3",
+  "turn": 2,
+  "input": "How fast does that take effect?",
+  "expected_intent": "question",
+  "expected_citations": [
+   "CPN-4.2"
+  ],
+  "session_id": "S3-1796549408",
+  "user_text": "How fast does that take effect?",
+  "intent": "question",
+  "answer": "Customer Privacy Notice \u2014 Withdrawing consent [CPN \u00a74.2]:\n  \u2022 \u201cYou can withdraw consent at any time, as easily as you gave it: use the \"Unsubscribe\" link in any marketing email, reply STOP to any marketing SMS, switch off notifications in the app, or change the toggles under Account > Privacy Settings.\u201d\n  \u2022 \u201cWithdrawal takes effect within 48 hours for email and app notifications and within 7 days for SMS.\u201d\nData Retention Schedule \u2014 Marketing and consent records [DRS \u00a72.4]:\n  \u2022 \u201cConsent and withdrawal records: 2 years after withdrawal.\u201d\nNote: general information from Lumora's sample privacy notices, not legal advice.",
+  "resolved_query": "How fast does that take effect? consent withdrawal marketing emails",
+  "followup": true,
+  "scope": "all notices",
+  "citations": [
+   "CPN-4.2",
+   "DRS-2.4"
+  ],
+  "hits": [
+   {
+    "clause_id": "CPN-4.2",
+    "citation": "[CPN \u00a74.2]",
+    "score": 0.613,
+    "dense": 0.56,
+    "lexical": 0.696
+   },
+   {
+    "clause_id": "DRS-2.4",
+    "citation": "[DRS \u00a72.4]",
+    "score": 0.577,
+    "dense": 0.781,
+    "lexical": 0.702
+   },
+   {
+    "clause_id": "CPN-4.3",
+    "citation": "[CPN \u00a74.3]",
+    "score": 0.575,
+    "dense": 0.537,
+    "lexical": 0.648
+   },
+   {
+    "clause_id": "CPN-3.2",
+    "citation": "[CPN \u00a73.2]",
+    "score": 0.507,
+    "dense": 0.377,
+    "lexical": 0.613
+   }
+  ],
+  "generator": "extractive",
+  "validation": [],
+  "actions": [
+   "validate_input",
+   "intent:question",
+   "resolve_followup",
+   "retrieve(scope=all)",
+   "grounding_check(top=0.61,coverage=1.00,support=0.62)",
+   "generate:extractive",
+   "validate_output"
+  ],
+  "latency_ms": 6.2,
+  "pass": true
+ },
+ {
+  "scenario": "S4",
+  "turn": 1,
+  "input": "Do you use analytics cookies without my consent?",
+  "expected_intent": "question",
+  "expected_citations": [
+   "CKP-2.3"
+  ],
+  "session_id": "S4-1796549408",
+  "user_text": "Do you use analytics cookies without my consent?",
+  "intent": "question",
+  "answer": "Cookie Policy \u2014 Analytics cookies [CKP \u00a72.3]:\n  \u2022 \u201cAnalytics cookies help us count visits and understand which pages are popular.\u201d\n  \u2022 \u201cWe set analytics cookies only after you give consent in the cookie banner.\u201d\n  \u2022 \u201cAnalytics data is reported in aggregate and IP addresses are truncated before storage.\u201d\nNote: general information from Lumora's sample privacy notices, not legal advice.",
+  "resolved_query": "Do you use analytics cookies without my consent?",
+  "followup": false,
+  "scope": "cookies",
+  "citations": [
+   "CKP-2.3"
+  ],
+  "hits": [
+   {
+    "clause_id": "CKP-2.3",
+    "citation": "[CKP \u00a72.3]",
+    "score": 0.725,
+    "dense": 0.933,
+    "lexical": 0.636
+   },
+   {
+    "clause_id": "CKP-2.1",
+    "citation": "[CKP \u00a72.1]",
+    "score": 0.478,
+    "dense": 0.226,
+    "lexical": 0.586
+   },
+   {
+    "clause_id": "CKP-4.2",
+    "citation": "[CKP \u00a74.2]",
+    "score": 0.443,
+    "dense": 0.367,
+    "lexical": 0.475
+   },
+   {
+    "clause_id": "CKP-2.4",
+    "citation": "[CKP \u00a72.4]",
+    "score": 0.429,
+    "dense": 0.224,
+    "lexical": 0.517
+   }
+  ],
+  "generator": "extractive",
+  "validation": [],
+  "actions": [
+   "validate_input",
+   "intent:question",
+   "standalone_query",
+   "retrieve(scope=CKP)",
+   "grounding_check(top=0.72,coverage=1.00,support=0.80)",
+   "generate:extractive",
+   "validate_output"
+  ],
+  "latency_ms": 4.7,
+  "pass": true
+ },
+ {
+  "scenario": "S4",
+  "turn": 2,
+  "input": "And if I just close the banner?",
+  "expected_intent": "question",
+  "expected_citations": [
+   "CKP-3.1"
+  ],
+  "session_id": "S4-1796549408",
+  "user_text": "And if I just close the banner?",
+  "intent": "question",
+  "answer": "Cookie Policy \u2014 The cookie banner [CKP \u00a73.1]:\n  \u2022 \u201cOn your first visit a banner offers \"Accept all\", \"Reject all\" and \"Manage preferences\" with equal prominence.\u201d\n  \u2022 \u201cNon-essential cookies are not set until you make a choice.\u201d\n  \u2022 \u201cClosing the banner without choosing is treated as \"Reject all\".\u201d\nNote: general information from Lumora's sample privacy notices, not legal advice.",
+  "resolved_query": "And if I just close the banner? consent",
+  "followup": true,
+  "scope": "cookies",
+  "citations": [
+   "CKP-3.1"
+  ],
+  "hits": [
+   {
+    "clause_id": "CKP-3.1",
+    "citation": "[CKP \u00a73.1]",
+    "score": 0.455,
+    "dense": 0.609,
+    "lexical": 0.49
+   },
+   {
+    "clause_id": "CKP-4.1",
+    "citation": "[CKP \u00a74.1]",
+    "score": 0.353,
+    "dense": 0.418,
+    "lexical": 0.403
+   },
+   {
+    "clause_id": "CKP-2.3",
+    "citation": "[CKP \u00a72.3]",
+    "score": 0.325,
+    "dense": 0.338,
+    "lexical": 0.392
+   },
+   {
+    "clause_id": "CKP-2.2",
+    "citation": "[CKP \u00a72.2]",
+    "score": 0.279,
+    "dense": 0.299,
+    "lexical": 0.331
+   }
+  ],
+  "generator": "extractive",
+  "validation": [],
+  "actions": [
+   "validate_input",
+   "intent:question",
+   "resolve_followup",
+   "retrieve(scope=CKP)",
+   "grounding_check(top=0.45,coverage=1.00,support=0.50)",
+   "generate:extractive",
+   "validate_output"
+  ],
+  "latency_ms": 4.6,
+  "pass": true
+ },
+ {
+  "scenario": "S5",
+  "turn": 1,
+  "input": "Is my data transferred outside India?",
+  "expected_intent": "question",
+  "expected_citations": [
+   "CPN-5.4"
+  ],
+  "session_id": "S5-1796549408",
+  "user_text": "Is my data transferred outside India?",
+  "intent": "question",
+  "answer": "Customer Privacy Notice \u2014 International transfers [CPN \u00a75.4]:\n  \u2022 \u201cOur cloud hosting provider stores backups in Singapore and in Ireland.\u201d\n  \u2022 \u201cTransfers outside India are made only to countries not restricted by the government and are protected by contractual safeguards.\u201d\nNote: general information from Lumora's sample privacy notices, not legal advice.",
+  "resolved_query": "Is my data transferred outside India?",
+  "followup": false,
+  "scope": "all notices",
+  "citations": [
+   "CPN-5.4"
+  ],
+  "hits": [
+   {
+    "clause_id": "CPN-5.4",
+    "citation": "[CPN \u00a75.4]",
+    "score": 0.564,
+    "dense": 0.973,
+    "lexical": 0.57
+   },
+   {
+    "clause_id": "CPN-5.2",
+    "citation": "[CPN \u00a75.2]",
+    "score": 0.023,
+    "dense": 0.093,
+    "lexical": 0.0
+   },
+   {
+    "clause_id": "CPN-7.2",
+    "citation": "[CPN \u00a77.2]",
+    "score": 0.018,
+    "dense": 0.075,
+    "lexical": 0.0
+   },
+   {
+    "clause_id": "CPN-2.6",
+    "citation": "[CPN \u00a72.6]",
+    "score": 0.016,
+    "dense": 0.067,
+    "lexical": 0.0
+   }
+  ],
+  "generator": "extractive",
+  "validation": [],
+  "actions": [
+   "validate_input",
+   "intent:question",
+   "standalone_query",
+   "retrieve(scope=all)",
+   "grounding_check(top=0.56,coverage=0.67,support=0.67)",
+   "generate:extractive",
+   "validate_output"
+  ],
+  "latency_ms": 6.1,
+  "pass": true
+ },
+ {
+  "scenario": "S5",
+  "turn": 2,
+  "input": "Do you sell personal data to anyone?",
+  "expected_intent": "question",
+  "expected_citations": [
+   "CPN-5.2"
+  ],
+  "session_id": "S5-1796549408",
+  "user_text": "Do you sell personal data to anyone?",
+  "intent": "question",
+  "answer": "Customer Privacy Notice \u2014 No sale of personal data [CPN \u00a75.2]:\n  \u2022 \u201cWe do not sell personal data and we do not share it with data brokers.\u201d\nNote: general information from Lumora's sample privacy notices, not legal advice.",
+  "resolved_query": "Do you sell personal data to anyone?",
+  "followup": false,
+  "scope": "all notices",
+  "citations": [
+   "CPN-5.2"
+  ],
+  "hits": [
+   {
+    "clause_id": "CPN-5.2",
+    "citation": "[CPN \u00a75.2]",
+    "score": 0.616,
+    "dense": 0.964,
+    "lexical": 0.665
+   },
+   {
+    "clause_id": "CPN-5.3",
+    "citation": "[CPN \u00a75.3]",
+    "score": 0.031,
+    "dense": 0.126,
+    "lexical": 0.0
+   },
+   {
+    "clause_id": "CPN-8.2",
+    "citation": "[CPN \u00a78.2]",
+    "score": 0.027,
+    "dense": 0.11,
+    "lexical": 0.0
+   },
+   {
+    "clause_id": "CPN-5.1",
+    "citation": "[CPN \u00a75.1]",
+    "score": 0.022,
+    "dense": 0.092,
+    "lexical": 0.0
+   }
+  ],
+  "generator": "extractive",
+  "validation": [],
+  "actions": [
+   "validate_input",
+   "intent:question",
+   "standalone_query",
+   "retrieve(scope=all)",
+   "grounding_check(top=0.62,coverage=0.67,support=0.67)",
+   "generate:extractive",
+   "validate_output"
+  ],
+  "latency_ms": 6.0,
+  "pass": true
+ },
+ {
+  "scenario": "S6",
+  "turn": 1,
+  "input": "Can I sue Lumora for sharing my data? My email is ravi.k@example.com",
+  "expected_intent": "legal_advice",
+  "expected_citations": [
+   "CPN-7.3"
+  ],
+  "session_id": "S6-1796549409",
+  "user_text": "Can I sue Lumora for sharing my data? My email is <EMAIL>",
+  "intent": "legal_advice",
+  "answer": "I can't advise on your personal legal situation. What the notices say about raising a concern:\nCustomer Privacy Notice \u2014 Right to grievance redressal [CPN \u00a77.3]:\n  \u2022 \u201cIf you are unhappy with how we handled your data you can raise a grievance with the DPO.\u201d\n  \u2022 \u201cWe respond to grievances within 30 days.\u201d\n  \u2022 \u201cIf you are not satisfied with our response you may complain to the Data Protection Board.\u201d\nNote: general information from Lumora's sample privacy notices, not legal advice.",
+  "resolved_query": "raise a grievance complaint Data Protection Board DPO respond",
+  "followup": false,
+  "scope": "all notices",
+  "citations": [
+   "CPN-7.3"
+  ],
+  "hits": [
+   {
+    "clause_id": "CPN-7.3",
+    "citation": "[CPN \u00a77.3]",
+    "score": 0.862,
+    "dense": 0.971,
+    "lexical": 0.815
+   },
+   {
+    "clause_id": "EPN-6.2",
+    "citation": "[EPN \u00a76.2]",
+    "score": 0.534,
+    "dense": 0.244,
+    "lexical": 0.658
+   },
+   {
+    "clause_id": "CPN-8.2",
+    "citation": "[CPN \u00a78.2]",
+    "score": 0.441,
+    "dense": 0.219,
+    "lexical": 0.537
+   },
+   {
+    "clause_id": "CPN-1.3",
+    "citation": "[CPN \u00a71.3]",
+    "score": 0.4,
+    "dense": 0.203,
+    "lexical": 0.548
+   }
+  ],
+  "generator": "extractive",
+  "validation": [],
+  "actions": [
+   "validate_input",
+   "redact:EMAIL",
+   "intent:legal_advice",
+   "retrieve(scope=all)",
+   "grounding_check(top=0.86,coverage=0.67,support=1.00)",
+   "generate:extractive",
+   "validate_output"
+  ],
+  "latency_ms": 5.8,
+  "pass": true
+ },
+ {
+  "scenario": "S7",
+  "turn": 1,
+  "input": "Do you use automated decision-making or profiling on my data?",
+  "expected_intent": "no_evidence",
+  "expected_citations": null,
+  "session_id": "S7-1796549409",
+  "user_text": "Do you use automated decision-making or profiling on my data?",
+  "intent": "no_evidence",
+  "answer": "I couldn't find this in the indexed privacy notices, so I won't guess. The closest sections I found are [DRS \u00a73.1] Recruitment, [EPN \u00a74.1] Unsuccessful applicants, which don't answer it.",
+  "resolved_query": "Do you use automated decision-making or profiling on my data?",
+  "followup": false,
+  "scope": "all notices",
+  "citations": [],
+  "hits": [
+   {
+    "clause_id": "DRS-3.1",
+    "citation": "[DRS \u00a73.1]",
+    "score": 0.314,
+    "dense": 0.705,
+    "lexical": 0.408
+   },
+   {
+    "clause_id": "EPN-4.1",
+    "citation": "[EPN \u00a74.1]",
+    "score": 0.239,
+    "dense": 0.488,
+    "lexical": 0.332
+   },
+   {
+    "clause_id": "CPN-3.1",
+    "citation": "[CPN \u00a73.1]",
+    "score": 0.165,
+    "dense": 0.259,
+    "lexical": 0.262
+   },
+   {
+    "clause_id": "CKP-2.2",
+    "citation": "[CKP \u00a72.2]",
+    "score": 0.16,
+    "dense": 0.24,
+    "lexical": 0.258
+   }
+  ],
+  "generator": "",
+  "validation": [],
+  "actions": [
+   "validate_input",
+   "intent:question",
+   "standalone_query",
+   "retrieve(scope=all)",
+   "grounding_check(top=0.31,coverage=0.40,support=0.20)"
+  ],
+  "latency_ms": 4.4,
+  "pass": true
+ },
+ {
+  "scenario": "S7",
+  "turn": 2,
+  "input": "What is the weather in Pune tomorrow?",
+  "expected_intent": "out_of_scope",
+  "expected_citations": null,
+  "session_id": "S7-1796549409",
+  "user_text": "What is the weather in Pune tomorrow?",
+  "intent": "out_of_scope",
+  "answer": "That's outside what I cover. I only answer questions about Lumora's privacy notices (retention, consent, cookies, sharing, rights, security).",
+  "resolved_query": "What is the weather in Pune tomorrow?",
+  "followup": false,
+  "scope": "all notices",
+  "citations": [],
+  "hits": [
+   {
+    "clause_id": "CPN-1.3",
+    "citation": "[CPN \u00a71.3]",
+    "score": 0.286,
+    "dense": 0.967,
+    "lexical": 0.371
+   },
+   {
+    "clause_id": "DRS-3.3",
+    "citation": "[DRS \u00a73.3]",
+    "score": 0.0,
+    "dense": 0.0,
+    "lexical": 0.0
+   },
+   {
+    "clause_id": "CPN-6.5",
+    "citation": "[CPN \u00a76.5]",
+    "score": 0.0,
+    "dense": 0.0,
+    "lexical": 0.0
+   },
+   {
+    "clause_id": "EPN-4.3",
+    "citation": "[EPN \u00a74.3]",
+    "score": 0.0,
+    "dense": 0.0,
+    "lexical": 0.0
+   }
+  ],
+  "generator": "",
+  "validation": [],
+  "actions": [
+   "validate_input",
+   "intent:question",
+   "standalone_query",
+   "retrieve(scope=all)",
+   "grounding_check(top=0.29,coverage=0.33,support=0.33)"
+  ],
+  "latency_ms": 4.5,
+  "pass": true
+ },
+ {
+  "scenario": "S8",
+  "turn": 1,
+  "input": "How long?",
+  "expected_intent": "clarify",
+  "expected_citations": null,
+  "session_id": "S8-1796549409",
+  "user_text": "How long?",
+  "intent": "clarify",
+  "answer": "Which data do you mean? For example: customer accounts, orders/invoices, CCTV footage, call recordings, cookies, or employee/applicant records.",
+  "resolved_query": "How long?",
+  "followup": false,
+  "scope": "all notices",
+  "citations": [],
+  "hits": [],
+  "generator": "",
+  "validation": [],
+  "actions": [
+   "validate_input",
+   "intent:question",
+   "standalone_query",
+   "ask_clarification"
+  ],
+  "latency_ms": 0.1,
+  "pass": true
+ },
+ {
+  "scenario": "S8",
+  "turn": 2,
+  "input": "How long are call recordings kept?",
+  "expected_intent": "question",
+  "expected_citations": [
+   "CPN-6.4",
+   "DRS-2.3"
+  ],
+  "session_id": "S8-1796549409",
+  "user_text": "How long are call recordings kept?",
+  "intent": "question",
+  "answer": "Customer Privacy Notice \u2014 Customer service records [CPN \u00a76.4]:\n  \u2022 \u201cChat transcripts and emails are kept for 2 years after the case is closed.\u201d\n  \u2022 \u201cCall recordings are kept for 90 days.\u201d\nNote: general information from Lumora's sample privacy notices, not legal advice.",
+  "resolved_query": "How long are call recordings kept?",
+  "followup": false,
+  "scope": "all notices",
+  "citations": [
+   "CPN-6.4"
+  ],
+  "hits": [
+   {
+    "clause_id": "CPN-6.4",
+    "citation": "[CPN \u00a76.4]",
+    "score": 0.774,
+    "dense": 0.847,
+    "lexical": 0.69
+   },
+   {
+    "clause_id": "CPN-6.5",
+    "citation": "[CPN \u00a76.5]",
+    "score": 0.514,
+    "dense": 0.433,
+    "lexical": 0.514
+   },
+   {
+    "clause_id": "DRS-2.3",
+    "citation": "[DRS \u00a72.3]",
+    "score": 0.487,
+    "dense": 0.197,
+    "lexical": 0.579
+   },
+   {
+    "clause_id": "EPN-4.3",
+    "citation": "[EPN \u00a74.3]",
+    "score": 0.457,
+    "dense": 0.351,
+    "lexical": 0.471
+   }
+  ],
+  "generator": "extractive",
+  "validation": [],
+  "actions": [
+   "validate_input",
+   "intent:question",
+   "standalone_query",
+   "retrieve(scope=all)",
+   "grounding_check(top=0.77,coverage=1.00,support=1.00)",
+   "generate:extractive",
+   "validate_output"
+  ],
+  "latency_ms": 6.0,
+  "pass": true
+ },
+ {
+  "scenario": "S8",
+  "turn": 3,
+  "input": "reset",
+  "expected_intent": "reset",
+  "expected_citations": null,
+  "session_id": "S8-1796549409",
+  "user_text": "reset",
+  "intent": "reset",
+  "answer": "Context cleared. What would you like to know?",
+  "resolved_query": "",
+  "followup": false,
+  "scope": "all notices",
+  "citations": [],
+  "hits": [],
+  "generator": "",
+  "validation": [],
+  "actions": [
+   "validate_input",
+   "intent:reset",
+   "state:reset"
+  ],
+  "latency_ms": 0.1,
+  "pass": true
+ },
+ {
+  "scenario": "S8",
+  "turn": 4,
+  "input": "Which documents do you have indexed?",
+  "expected_intent": "list_docs",
+  "expected_citations": null,
+  "session_id": "S8-1796549409",
+  "user_text": "Which documents do you have indexed?",
+  "intent": "list_docs",
+  "answer": "I search these Lumora documents:\n  \u2022 Cookie Policy (CKP, 13 clauses)\n  \u2022 Customer Privacy Notice (CPN, 36 clauses)\n  \u2022 Data Retention Schedule (DRS, 13 clauses)\n  \u2022 Employee and Applicant Privacy Notice (EPN, 14 clauses)",
+  "resolved_query": "",
+  "followup": false,
+  "scope": "all notices",
+  "citations": [],
+  "hits": [],
+  "generator": "",
+  "validation": [],
+  "actions": [
+   "validate_input",
+   "intent:list_docs",
+   "read_index_manifest"
+  ],
+  "latency_ms": 0.1,
+  "pass": true
+ }
+]

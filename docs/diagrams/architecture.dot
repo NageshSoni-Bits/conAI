@@ -1,0 +1,29 @@
+digraph G {
+  rankdir=TB; nodesep=0.35; ranksep=0.45; fontname="Helvetica"; node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#F4F6F8", color="#5B6770"]; edge [fontname="Helvetica", fontsize=9, color="#5B6770"];
+  label="Figure 1. Overall architecture — P45 Data Privacy Policy Navigator"; labelloc=t; fontsize=14;
+  subgraph cluster_off { label="Offline: index build (ingest.py, retriever.build_index)"; style="dashed"; color="#9AA5AD"; fontsize=11;
+    docs [label="Synthetic policy corpus\ndata/policies/*.md\n(CPN, CKP, EPN, DRS)", shape=folder, fillcolor="#FFFFFF"];
+    parse [label="Clause parser\n### x.y → Clause\n(76 clauses)"];
+    emb [label="Embedder\nTF-IDF + SVD (LSA)\n[optional MiniLM]"];
+    docs -> parse -> emb;
+  }
+  ui [label="User\nCLI  |  FastAPI /chat", fillcolor="#E3F0FB", color="#2F6EA8"];
+  orch [label="Orchestrator (L1–L3)\nvalidate → intent → resolve\n→ retrieve → ground → generate\n→ validate → update", fillcolor="#FFF4DD", color="#B07A12"];
+  state [label="Conversation state\nSQLite sessions + turns", shape=cylinder, fillcolor="#FFFFFF"];
+  chroma [label="Chroma vector store\n(cosine, persisted)\n+ BM25 lexical index", shape=cylinder, fillcolor="#FFFFFF"];
+  ret [label="Hybrid retriever (L6)\nα·dense + (1−α)·BM25\nscope filter, aspect re-rank"];
+  gen [label="Grounded generator (L7–L8)\nextractive quotes [DOC §x.y]\n[optional LLM + fallback]"];
+  val [label="Validators\ninput: PII, injection, length\noutput: citations, quotes, disclaimer"];
+  logs [label="Trace log\nruntime/logs/trace.jsonl", shape=note, fillcolor="#FFFFFF"];
+  emb -> chroma [label="vectors + metadata"];
+  ui -> orch [label="message, session_id"];
+  orch -> state [label="READ at turn start\nWRITE at turn end", dir=both, color="#B07A12"];
+  orch -> val [label="check_input / check_output", dir=both];
+  orch -> ret [label="resolved query, scope, aspect"];
+  ret -> chroma [label="query embedding", dir=both];
+  ret -> orch [label="ranked clauses + scores", style=dashed];
+  orch -> gen [label="question + clauses ≥ τ"];
+  gen -> orch [label="answer + citations", style=dashed];
+  orch -> logs;
+  orch -> ui [label="validated answer", color="#2F6EA8"];
+}
