@@ -11,11 +11,8 @@ Each member commits **their own files from their own GitHub account**, so the co
 | 3 — Nagesh Soni | 2025AA05715 | Grounded RAG (L7–L8) and input/output controls | `generator.py`: `ExtractiveGenerator.select/generate`, `LLMGenerator`, `SYSTEM_PROMPT`; `validators.py`: `check_input`, `check_output` | All tests in `tests/test_validation_generation.py` | Hallucination test: stubbed LLM with an invented citation → fallback | Reviews Member 4's handling of refusal paths | [6c96615adc7789688d698032aef4eed4f33b36f6] | [8:10 -12:12] |
 | 4 — Vaahika Thakur | 2025AB05312 | Dialogue workflow (L1–L3), conversation state, CLI/API, scenario runner | `orchestrator.py`: `Navigator.handle/_turn/_resolve`, `detect_aspect`, `detect_scope`; `state.py`: `ConversationState`, `SessionStore`; `cli.py`; `api.py`; `scripts/run_scenarios.py` | `tests/test_conversation.py` (F1–F7, N1–N6) | `evidence/transcripts/S1–S8.md`, latency figures | Reviews Member 1's ingestion for clause-ID stability | [ab9d05723ead7ac4a5764dde40420c06c5e0f20e, a2bfbd99a25e4bbf1266f4ceb99b38c29413d9d9] | [12:12–16:09] |
 
-## Technical challenge resolved (one per member — confirm or replace with your own)
-- **Member 1.** At first the clause text was embedded with the document title. Every clause in a document then looked alike. Removing the title and keeping the section headings fixed this. It was verified on the gold set.
-- **Member 2.** The query "weather in Pune tomorrow" scored 0.97 dense similarity because "Pune" appears in the DPO address. A vocabulary-coverage factor fixed this: score × √coverage, with rejection below 0.4 coverage.
-- **Member 3.** "Automated decision-making" matched a recruitment clause on the single word "decision". A clause-support check fixed this: at least 25% of the query's words must appear in the best clause.
-- **Member 4.** "How do I withdraw consent…" was wrongly treated as a follow-up of the previous cookie question and inherited its scope. Follow-up detection was narrowed to explicit cues, short pronoun questions, or questions without a subject.
-
-## Individual AI-use declarations
-Each member adds a short declaration covering the tool, what it helped with, and what they changed, tested and can explain (see report §10).
+## Technical challenge resolved
+- **Varun Kubba:** At first the clause text was embedded with the document title. Every clause in a document then looked alike. Removing the title and keeping the section headings fixed this. It was verified on the gold set.
+- **Uttam Kumar:** The query "weather in Pune tomorrow" scored 0.97 dense similarity because "Pune" appears in the DPO address. A vocabulary-coverage factor fixed this: score × √coverage, with rejection below 0.4 coverage.
+- **Nagesh Soni:** "Automated decision-making" matched a recruitment clause on the single word "decision". A clause-support check fixed this: at least 25% of the query's words must appear in the best clause.
+- **Vaahika Thakur:** "How do I withdraw consent…" was wrongly treated as a follow-up of the previous cookie question and inherited its scope. Follow-up detection was narrowed to explicit cues, short pronoun questions, or questions without a subject.
