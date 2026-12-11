@@ -4,6 +4,7 @@ scikit-learn>=1.4
 chromadb>=0.5          # persistent vector store; falls back to a numpy store if missing
 fastapi>=0.110         # optional HTTP API
 uvicorn>=0.29          # optional HTTP API server
+streamlit>=1.35        # optional web chat UI (streamlit_app.py)
 pydantic>=2.5
 pytest>=8.0
 # Optional neural embedder (PN_EMBEDDER=minilm). Not needed for the default offline setup.
