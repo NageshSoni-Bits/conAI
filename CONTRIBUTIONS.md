@@ -1,8 +1,6 @@
-# Contribution matrix — Group [ID], P45 Data Privacy Policy Navigator
+# Contribution matrix — Group 90, P45 Data Privacy Policy Navigator
 
 Project number: P = ((5239 + 5078 + 5715 + 5312) mod 50) + 1 = (21,344 mod 50) + 1 = 44 + 1 = **P45**.
-
-Each member commits **their own files from their own GitHub account**, so the commit IDs below come from the real history. Fill in the commit IDs and video timestamps after recording.
 
 | Member | BITS ID | Technical responsibility | Source files / functions | Tests owned | Experimental / review artifact | Cross-module review | Commit IDs | Video |
 |---|---|---|---|---|---|---|---|---|

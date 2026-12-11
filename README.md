@@ -1,6 +1,6 @@
 # P45 — Data Privacy Policy Navigator
 
-Conversational AI, Assignment 1 Phase I (S1-26_AIMLCZG521). Group `[ID]`.
+Conversational AI, Assignment 1 Phase I (S1-26_AIMLCZG521). Group 90.
 
 A conversational assistant that answers retention, consent, cookie, sharing and rights questions about a sample organisation's privacy notices. Every answer quotes the clause it relies on and cites it as `[DOC §x.y]`. Questions the notices don't answer get a refusal, never a guess. Follow-up questions such as *"what about for job applicants?"* reuse the topic of the previous turn.
 
